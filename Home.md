@@ -1,6 +1,8 @@
 # Heading 1
 
-## Heading 2
+Here is my text.
+
+
 
 ### Heading 3
 
@@ -8,3 +10,7 @@
 
 ##### Heading 5
 Welcome to the MyWritings wiki!
+
+|Col1 |Col2 | Col3|
+--- | --- | ---
+| Col1 text | Col2 text |

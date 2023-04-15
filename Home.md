@@ -26,6 +26,6 @@ Welcome to the MyWritings wiki!
 
 <div align="left">
  <a href="https://www.youtube.com/watch?v=mVbq4EjFK5c"> 
-  <img src ="http://img.youtube.com/vi/<insert-youtube-video-id-here>/maxresdefault.jpg" style="width:100%" >
+  <img src ="https://raw.githubusercontent.com/Jnagasuresh/MyWritings/514dbabd28ef6259782c3f8a2f628ea98d5daedf/thank%20you.PNG" style="width:100%" >
  </a>
 </div>

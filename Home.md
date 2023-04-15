@@ -24,3 +24,8 @@ Welcome to the MyWritings wiki!
 [nags@gmail.com](mailto:nags@gmail.com)
 
 
+<div align="left">
+ <a href="https://www.youtube.com/watch?v=mVbq4EjFK5c"> 
+  <img src ="http://img.youtube.com/vi/<insert-youtube-video-id-here>/maxresdefault.jpg" style="width:100%" >
+ </a>
+</div>
